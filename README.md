@@ -32,12 +32,9 @@ A hands-on cloud security project that protects customer PII for **AnyCompany Fi
 - Security groups are stateful, network ACLs are stateless, and either one can block traffic.
 - Logs become useful when they trigger alerts and action.
 
-## Repository contents
+## Documentation
 
-| Path | Description |
-|---|---|
-| `images/` | Project overview and architecture topology |
-| `terraform/phase1.tf` | Terraform version of Phase 1. Passes `terraform fmt -check`; `validate`, `plan` and `apply` have not been run. |
+[Step-by-step deployment guide (PDF)](Securing-Financial-Workload-AWS.pdf)
 
 ## Author
 
